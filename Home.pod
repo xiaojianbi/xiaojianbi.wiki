@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+    <style>
+        body {
+            background-color: #333;
+            color: white;
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            flex-direction: column;
+        }
+
+        .password-form {
+            text-align: center;
+        }
+
+        .password-input {
+            background-color: #ebfbf3;
+            color: #a97878;
+            padding: 10px;
+            border: none;
+            border-radius: 5px;
+            text-align: center;
+            width: 100px;
+            outline: none;
+        }
+
+        .password-input:focus {
+            outline: none;
+            border: 2px solid #999;
+        }
+
+        .btn {
+            background-color: #555;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background-color: #777;
+        }
+
+        .instruction-text {
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+ 发送任意信息到：htxk888@hotmail.com 即可获取最新地址  -----最新地址：riniba.com
+
+
+</body>
+</html>
